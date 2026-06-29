@@ -1,0 +1,19 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #1e1e2e;
+  --panel: #252537;
+  --panel2: #2a2a3e;
+  --border: #36364f;
+  --text: #e4e4ef;
+  --muted: #9a9ab0;
+  --accent: #4B77D8;
+  --accent-hover: #5a85e6;
+}
+html, body, #root { height: 100%; }
+body {
+  font-family: "Malgun Gothic", "맑은 고딕", -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+button { font-family: inherit; cursor: pointer; }
+input { font-family: inherit; }
